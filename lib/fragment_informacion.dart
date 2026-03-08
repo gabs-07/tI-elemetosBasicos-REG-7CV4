@@ -54,7 +54,7 @@ class _FragmentInformacionState extends State<FragmentInformacion> {
                   ClipRRect(
                     borderRadius: BorderRadius.circular(8),
                     child: Image.network(
-                      'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Taj_Mahal_in_March_2004.jpg/320px-Taj_Mahal_in_March_2004.jpg',
+                      'https://storage.googleapis.com/cms-storage-bucket/70760bf1e88b184bb1bc.png',
                       height: 80,
                     ),
                   ),
