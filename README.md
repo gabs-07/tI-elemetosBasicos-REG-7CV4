@@ -7,6 +7,7 @@ Aplicación de demostración Flutter que muestra distintos componentes de interf
 La app está organizada en cinco secciones principales, accesibles desde la barra de navegación inferior:
 
 - **TextFields:** Permite al usuario ingresar texto y ver cómo se captura y muestra la información.
+<img width="200" height="400" alt="Image" src="https://github.com/user-attachments/assets/776dc558-d8e8-4fb3-8fd8-c128e94dec4e" />
 - **Botones:** Ejemplos de botones interactivos con acciones y estilos personalizados.
 - **Selección:** Incluye Checkbox, Radio y Switch para seleccionar opciones y activar/desactivar funciones.
 - **Listas:** Muestra una lista de las Siete Maravillas del Mundo Moderno, permitiendo seleccionar y visualizar descripciones.
