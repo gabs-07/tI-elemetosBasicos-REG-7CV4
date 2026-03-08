@@ -1,17 +1,29 @@
-# interfazusuario
+# InterfazUsuario
 
-A new Flutter project.
+Aplicación de demostración Flutter que muestra distintos componentes de interfaz gráfica y su uso práctico. Incluye ejemplos interactivos de campos de texto, botones, elementos de selección, listas y elementos informativos, ideal para aprender o mostrar las capacidades de Flutter en la creación de interfaces modernas y atractivas.
 
-## Getting Started
+## Descripción de la app
 
-This project is a starting point for a Flutter application.
+La app está organizada en cinco secciones principales, accesibles desde la barra de navegación inferior:
 
-A few resources to get you started if this is your first Flutter project:
+- **TextFields:** Permite al usuario ingresar texto y ver cómo se captura y muestra la información.
+- **Botones:** Ejemplos de botones interactivos con acciones y estilos personalizados.
+- **Selección:** Incluye Checkbox, Radio y Switch para seleccionar opciones y activar/desactivar funciones.
+- **Listas:** Muestra una lista de las Siete Maravillas del Mundo Moderno, permitiendo seleccionar y visualizar descripciones.
+- **Información:** Presenta elementos informativos como textos, iconos y barras de progreso.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Instrucciones de uso
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Asegúrate de tener Flutter instalado en tu sistema ([Guía oficial](https://docs.flutter.dev/get-started/install)).
+2. Clona o descarga este repositorio.
+3. Abre una terminal en la carpeta del proyecto y ejecuta:
+	```
+	flutter pub get
+	flutter run
+	```
+4. Navega entre las secciones usando la barra inferior para explorar los diferentes componentes.
+
+## Recursos útiles
+
+- [Documentación oficial de Flutter](https://docs.flutter.dev/)
+- [Codelabs y tutoriales](https://docs.flutter.dev/codelabs)

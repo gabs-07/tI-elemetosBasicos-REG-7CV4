@@ -19,37 +19,77 @@ class _FragmentSeleccionState extends State<FragmentSeleccion> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
+          Text(
             'Elementos de selección',
-            style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+            style: Theme.of(context).textTheme.titleLarge,
           ),
           const SizedBox(height: 8),
           const Text(
-            'Permiten seleccionar opciones, activar/desactivar funciones o elegir entre alternativas.',
-            style: TextStyle(fontSize: 16),
+            'Permiten seleccionar opciones, activar/desactivar funciones o elegir entre alternativas. Son esenciales para personalizar la experiencia.',
+            style: TextStyle(fontSize: 16, color: Colors.black87),
           ),
           const SizedBox(height: 16),
-          CheckboxListTile(
-            title: const Text('CheckBox'),
-            value: _check,
-            onChanged: (val) => setState(() => _check = val ?? false),
+          Card(
+            color: Colors.teal.withOpacity(0.08),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+            child: CheckboxListTile(
+              title: const Text('CheckBox'),
+              value: _check,
+              activeColor: Colors.teal,
+              onChanged: (val) {
+                setState(() => _check = val ?? false);
+                ScaffoldMessenger.of(context).showSnackBar(
+                  SnackBar(content: Text(_check ? 'CheckBox activado' : 'CheckBox desactivado')),
+                );
+              },
+            ),
           ),
-          RadioListTile<String>(
-            title: const Text('Opción 1'),
-            value: 'Opción 1',
-            groupValue: _radio,
-            onChanged: (val) => setState(() => _radio = val ?? 'Opción 1'),
+          Card(
+            color: Colors.amber.withOpacity(0.08),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+            child: Column(
+              children: [
+                RadioListTile<String>(
+                  title: const Text('Opción 1'),
+                  value: 'Opción 1',
+                  groupValue: _radio,
+                  activeColor: Colors.teal,
+                  onChanged: (val) {
+                    setState(() => _radio = val ?? 'Opción 1');
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(content: Text('Seleccionaste Opción 1')),
+                    );
+                  },
+                ),
+                RadioListTile<String>(
+                  title: const Text('Opción 2'),
+                  value: 'Opción 2',
+                  groupValue: _radio,
+                  activeColor: Colors.teal,
+                  onChanged: (val) {
+                    setState(() => _radio = val ?? 'Opción 1');
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(content: Text('Seleccionaste Opción 2')),
+                    );
+                  },
+                ),
+              ],
+            ),
           ),
-          RadioListTile<String>(
-            title: const Text('Opción 2'),
-            value: 'Opción 2',
-            groupValue: _radio,
-            onChanged: (val) => setState(() => _radio = val ?? 'Opción 1'),
-          ),
-          SwitchListTile(
-            title: const Text('Switch'),
-            value: _switch,
-            onChanged: (val) => setState(() => _switch = val),
+          Card(
+            color: Colors.teal.withOpacity(0.08),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+            child: SwitchListTile(
+              title: const Text('Switch'),
+              value: _switch,
+              activeColor: Colors.teal,
+              onChanged: (val) {
+                setState(() => _switch = val);
+                ScaffoldMessenger.of(context).showSnackBar(
+                  SnackBar(content: Text(_switch ? 'Switch activado' : 'Switch desactivado')),
+                );
+              },
+            ),
           ),
         ],
       ),
